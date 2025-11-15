@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>UEA Jhon — Demo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="logo-mold" aria-label="Logotipo (molde)">
+        <!-- espaço reservado para logo futuro -->
+        <svg width="56" height="56" viewBox="0 0 100 100" aria-hidden="true">
+          <rect x="6" y="6" width="88" height="88" rx="14" fill="none" stroke="var(--accent)" stroke-width="6" stroke-dasharray="6 6"/>
+          <circle cx="50" cy="40" r="14" fill="var(--accent)" opacity="0.15" />
+        </svg>
+      </div>
+
+      <nav class="main-nav" aria-label="Navegação principal">
+        <a href="#">Início</a>
+        <a href="#">Sobre</a>
+        <a href="#">Serviços</a>
+        <a href="#">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <h1>Carrossel de Imagens — Troque facilmente</h1>
+        <p class="lead">Clique nas setas para navegar. Use os botões "Trocar imagem" para atualizar uma imagem localmente.</p>
+
+        <div class="carousel" id="carousel" aria-roledescription="carousel">
+          <button class="carousel-control prev" id="prev" aria-label="Anterior">‹</button>
+          <div class="slides" id="slides">
+            <figure class="slide" data-index="0">
+              <img src="https://picsum.photos/seed/1/1200/600" alt="Slide 1">
+              <figcaption>
+                <button class="replace-btn">Trocar imagem</button>
+                <input type="file" accept="image/*" class="replace-input" aria-label="Substituir imagem 1">
+              </figcaption>
+            </figure>
+
+            <figure class="slide" data-index="1">
+              <img src="https://picsum.photos/seed/2/1200/600" alt="Slide 2">
+              <figcaption>
+                <button class="replace-btn">Trocar imagem</button>
+                <input type="file" accept="image/*" class="replace-input" aria-label="Substituir imagem 2">
+              </figcaption>
+            </figure>
+
+            <figure class="slide" data-index="2">
+              <img src="https://picsum.photos/seed/3/1200/600" alt="Slide 3">
+              <figcaption>
+                <button class="replace-btn">Trocar imagem</button>
+                <input type="file" accept="image/*" class="replace-input" aria-label="Substituir imagem 3">
+              </figcaption>
+            </figure>
+          </div>
+
+          <button class="carousel-control next" id="next" aria-label="Próximo">›</button>
+
+          <div class="indicators" id="indicators" role="tablist" aria-label="Indicadores do carrossel"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <h3>Contato</h3>
+        <p>Empresa Exemplo LTDA<br>
+        E-mail: contato@exemplo.com<br>
+        Telefone: (11) 5555-1234</p>
+      </div>
+
+      <div class="footer-col">
+        <h3>Endereço</h3>
+        <p>Rua Fictícia, 123<br>
+        Bairro Demo — Cidade, Estado<br>
+        CEP 00000-000</p>
+      </div>
+
+      <div class="footer-col">
+        <h3>Redes</h3>
+        <p>
+          <a href="#">Instagram (fictício)</a><br>
+          <a href="#">LinkedIn (fictício)</a><br>
+          <a href="#">Twitter (fictício)</a>
+        </p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">© <span id="year"></span> Empresa Exemplo — Todos os direitos reservados.</div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+</body>
+</html>
